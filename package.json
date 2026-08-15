@@ -1,0 +1,19 @@
+{
+  "name": "cacheprobe-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Probe HTTP cache headers for a URL list and report max-age and validators as JSONL.",
+  "author": "Mason Wallace",
+  "license": "MIT",
+  "bin": {
+    "cacheprobe": "./src/cacheprobe.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cacheprobe.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}
